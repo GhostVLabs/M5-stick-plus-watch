@@ -1,1 +1,1 @@
-# M5-stick-plus-watch
+# M5-watch
