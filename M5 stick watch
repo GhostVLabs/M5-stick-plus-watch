@@ -1,0 +1,26 @@
+from m5stack import *
+from m5ui import *
+from uiflow import *
+lcd.setRotation(3)
+
+
+setScreenColor(0x111111)
+
+
+
+
+
+
+
+
+label0 = M5TextBox(0, 64, "label0", lcd.FONT_DejaVu18, 0x2dff00, rotate=0)
+title0 = M5Title(title="Welcome", x=60, fgcolor=0xff0000, bgcolor=0x000000)
+
+
+setScreenColor(0x000000)
+axp.setLcdBrightness(75)
+title0.show()
+rtc.setTime(2026, 8, 15, 7, 46, 50)
+while True:
+  label0.setText(str(rtc.now()))
+  wait_ms(2)
